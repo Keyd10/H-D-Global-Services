@@ -2,3 +2,5 @@ empresa.local.json
 .env
 node_modules/
 /dist/
+
+.wrangler/

@@ -1,0 +1,15 @@
+{
+  "name": "hydglobalservices",
+  "compatibility_date": "2025-12-01",
+  "assets": {
+    "directory": "./dist/public",
+    "not_found_handling": "404-page"
+  },
+  "workers_dev": true,
+  "routes": [
+    {
+      "pattern": "hydglobalservices.es",
+      "custom_domain": true
+    }
+  ]
+}
