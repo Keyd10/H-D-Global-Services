@@ -15,7 +15,7 @@
   panel.className = 'hd-consent';
   panel.setAttribute('aria-label','Preferencias de cookies');
   panel.innerHTML = `<strong>¿Nos ayudas a mejorar la web?</strong>
-    <p>Con tu permiso, H&amp;D usa cookies de Google Analytics para medir visitas y clics de contacto. Puedes llamar y navegar aunque las rechaces. <a href="/cookies">Más información</a></p>
+    <p>Con tu permiso, H&amp;D usa cookies de Google Analytics para medir visitas y clics de contacto. Puedes llamar y navegar aunque las rechaces. <a href="/cookies">Consultar la política de cookies</a></p>
     <div><button type="button">Rechazar</button><button type="button">Aceptar</button></div>`;
   panel.hidden = true;
   document.body.append(panel);

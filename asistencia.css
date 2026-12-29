@@ -580,3 +580,15 @@ a[data-canal="whatsapp"]::before {
 @media (max-width: 370px) {
   .filtros-galeria button { font-size: 13px; padding-inline: 10px; }
 }
+
+/* Evita que la navegación expandida desplace la portada mientras carga el menú. */
+@media (max-width:760px) and (scripting:enabled) {
+  .header .menu-boton[hidden] + #menu-principal {
+    position:absolute;
+    visibility:hidden;
+    animation: recuperar-menu 0s 2s forwards;
+  }
+}
+@keyframes recuperar-menu {
+  to { position:static; visibility:visible; }
+}

@@ -95,7 +95,7 @@ const paginas=["index","aviso-legal","privacidad","cookies","cobertura","casos-d
   ...Object.keys(oficios).map(s=>"servicios/"+s)];
 
 test("el sitemap y las fichas para compartir coinciden con las páginas públicas", async ()=>{
-  const leer = ruta => readFile(new URL("../"+ruta,import.meta.url),"utf8");
+  const leer = async ruta => (await readFile(new URL("../"+ruta,import.meta.url),"utf8")).replaceAll("\r\n","\n");
   const xml = await leer("sitemap.xml");
   const destinos = [...xml.matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>m[1]);
   const base = destinos[0];
